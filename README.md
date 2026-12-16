@@ -47,6 +47,16 @@ Operations include:
 - loading the full acceptance list,
 - updating acceptance info (flag, accepting worker, date).
 
+## Screenshots
+
+The data is made up.
+
+### Acceptance window
+
+Qualification and description of the document, with the list of people who have to accept it.
+
+![Acceptance window](Screenshots/acceptance-window.png)
+
 ## Technology
 - .NET Framework 4.8
 - WPF
